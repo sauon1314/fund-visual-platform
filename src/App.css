@@ -1,0 +1,38 @@
+body {
+  background: #f5f6fa;
+}
+.logo {
+  font-family: 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+}
+.ant-layout-content {
+  background: #fff;
+  margin: 24px 16px 0;
+  padding: 24px;
+  min-height: 280px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #f0f1f2;
+}
+
+.summary-row {
+  margin-bottom: 32px !important;
+}
+.summary-card {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.08);
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+  background-image: radial-gradient(circle at 10% 20%, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 50%);
+  min-height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.summary-stat .ant-statistic-title {
+  font-size: 16px;
+  color: #555;
+}
+.summary-stat .ant-statistic-content {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+}
